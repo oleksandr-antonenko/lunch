@@ -81,8 +81,8 @@ importers:
         specifier: ^7.8.1
         version: 7.8.2
       undici:
-        specifier: ^7.24.6
-        version: 7.24.6
+        specifier: ^7.30.3
+        version: 7.30.3
     devDependencies:
       '@eslint/eslintrc':
         specifier: ^3.2.0
@@ -6126,6 +6126,10 @@ packages:
 
   undici@7.24.6:
     resolution: {integrity: sha512-Xi4agocCbRzt0yYMZGMA6ApD7gvtUFaxm4ZmeacWI4cZxaF6C+8I8QfofC20NAePiB/IcvZmzkJ7XPa471AEtA==}
+    engines: {node: '>=20.18.1'}
+
+  undici@7.30.3:
+    resolution: {integrity: sha512-Zlb+QdzEW3+j3Yt5GyAycC7nFHhrGQaZhK0C65WWslTvEh11sN3G5EkBkboFt+dcNZEGSFuK3XoDSq6YqmXo5Q==}
     engines: {node: '>=20.18.1'}
 
   unicorn-magic@0.3.0:
@@ -13024,6 +13028,8 @@ snapshots:
   undici-types@6.21.0: {}
 
   undici@7.24.6: {}
+
+  undici@7.30.3: {}
 
   unicorn-magic@0.3.0: {}
 
